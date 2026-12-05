@@ -1,35 +1,293 @@
-QSheet
-關於這款應用 QSheet — 一款簡單、快速、安全的行動電子表格應用程式！
+以下可直接儲存為 `index.html`，標題已放大，並支援手機瀏覽。圖表名稱也統一為目前的「環狀圖」。
 
-直接在手機上建立表格、記錄數據和製作圖表，輕鬆管理日常生活和工作。
+```html
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="QSheet 行動電子表格：建立表格、記錄資料、製作圖表，輕鬆管理生活與工作。">
+  <title>QSheet｜行動電子表格</title>
 
-使用血壓記錄、每日收支、購物清單和任務等模板，輕鬆上手。 QSheet 提供圖表、提醒、自動計算和資料加密功能，讓追蹤更輕鬆，資料更易於理解。
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-主要特點
-✅ 即用型範本 使用血壓、收入和支出、購物清單、習慣等範本快速建立追蹤器。根據您的需求進行自訂。
+    body {
+      margin: 0;
+      background: #f4f7fb;
+      color: #263244;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "Microsoft JhengHei", sans-serif;
+      line-height: 1.9;
+    }
 
-✅ 多種圖表類型 使用圓餅圖、環形圖、長條圖、折線圖和組合圖來探索支出份額、類別總和和趨勢。
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
 
-✅ 自訂圖表和標籤 為每個表格儲存多個圖表，並隨時切換。選擇類別、資料欄位和計算方式，例如求和、平均值或計數。在圓餅圖中顯示類別名稱、數值和百分比。
+    header {
+      padding: 48px 28px;
+      border-radius: 24px;
+      background: #142c49;
+      color: white;
+      text-align: center;
+    }
 
-✅ 定時提醒 設定提醒時間和重複計劃，養成追蹤支出、健康和日常活動的習慣。
+    h1 {
+      margin: 0;
+      font-size: clamp(56px, 12vw, 88px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+    }
 
-✅ 彈性的表格 建立帶有文字、數字、日期、複選框、下拉清單、評分、圖像、公式等的自訂表格。
+    .subtitle {
+      margin: 20px 0 0;
+      font-size: clamp(20px, 4vw, 28px);
+      font-weight: 600;
+    }
 
-✅ 自動公式計算 只需設定一次公式，即可自動計算每筆記錄的結果，減少重複性工作，節省時間。
+    .intro {
+      margin: 32px 0;
+      font-size: 18px;
+    }
 
-✅ 尋找和整理資料 使用搜尋、篩選、排序、列分組和分類總和來尋找重要內容並保持資料井然有序。
+    h2 {
+      margin: 40px 0 24px;
+      color: #142c49;
+      font-size: clamp(28px, 6vw, 36px);
+      line-height: 1.4;
+    }
 
-✅ 可調式顯示設定 自訂列寬、行高和字體大小，以便在手機上舒適地查看和編輯。
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
 
-✅ 支援匯出 Excel、PDF 和 CSV 文件，輕鬆分享、列印和整理您的資料。 Excel 和 PDF 匯出檔案可以包含表格中儲存的多個圖表，無論您目前查看的是表格還是圖表。 CSV 匯入功能也方便您與其他工具交換資料。
+    .feature {
+      padding: 24px;
+      border: 1px solid #e1e7ef;
+      border-radius: 18px;
+      background: white;
+    }
 
-✅ 密碼保護和加密 使用密碼和加密保護重要表格，以幫助保護您的隱私和記錄。
+    h3 {
+      margin: 0 0 12px;
+      color: #142c49;
+      font-size: 23px;
+      line-height: 1.5;
+    }
 
-✅ 加密備份與還原：備份到本機或 Google 雲端硬碟，每日自動備份，讓您更安心。更換設備或重新安裝應用程式時，可恢復您的資料。
+    p {
+      margin: 0 0 16px;
+      overflow-wrap: anywhere;
+    }
 
-從日常追蹤到工作管理，從整理表格到理解圖表，QSheet 將所有這些功能整合在一起！
+    .feature p {
+      margin: 0;
+      font-size: 17px;
+    }
 
-立即下載 QSheet，輕鬆追踪，自信管理！
+    .download {
+      margin-top: 40px;
+      padding: 32px 24px;
+      border-radius: 20px;
+      background: #fff0e8;
+      text-align: center;
+    }
 
+    .download h2 {
+      margin: 0 0 16px;
+    }
 
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      background: #c84016;
+      color: white;
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #a9320e;
+    }
+
+    .button:focus-visible {
+      outline: 3px solid #142c49;
+      outline-offset: 5px;
+    }
+
+    footer {
+      padding-top: 32px;
+      color: #68758a;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 20px 16px;
+      }
+
+      header {
+        padding: 36px 20px;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .feature {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>QSheet</h1>
+      <p class="subtitle">簡單、快速、安全的行動電子表格</p>
+    </header>
+
+    <section class="intro" aria-labelledby="about-title">
+      <h2 id="about-title">關於這款應用程式</h2>
+
+      <p>
+        直接在手機上建立表格、記錄資料和製作圖表，
+        輕鬆管理日常生活和工作。
+      </p>
+
+      <p>
+        使用血壓記錄、每日收支、購物清單和任務等範本，輕鬆上手。
+        QSheet 提供圖表、提醒、自動計算和資料加密功能，
+        讓追蹤更輕鬆，資料更容易理解。
+      </p>
+    </section>
+
+    <section aria-labelledby="features-title">
+      <h2 id="features-title">主要特色</h2>
+
+      <div class="features">
+        <article class="feature">
+          <h3>✅ 即用型範本</h3>
+          <p>
+            使用血壓、收入與支出、購物清單、習慣等範本，
+            快速建立追蹤表，並依照您的需求自訂。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 多種圖表類型</h3>
+          <p>
+            使用環狀圖、長條圖、折線圖和組合圖，
+            探索支出占比、類別總計和資料趨勢。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 自訂圖表和標籤</h3>
+          <p>
+            為每個表格儲存多個圖表，並隨時切換。
+            選擇類別、資料欄位和計算方式，例如加總、平均值或計數。
+            在環狀圖上顯示類別名稱、數值和百分比。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 定時提醒</h3>
+          <p>
+            設定提醒時間和重複排程，
+            養成記錄支出、健康和日常活動的習慣。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 彈性的表格</h3>
+          <p>
+            建立包含文字、數字、日期、核取方塊、下拉選單、
+            評分、圖片、公式等欄位的自訂表格。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 自動公式計算</h3>
+          <p>
+            只需設定一次公式，即可自動計算每筆記錄的結果，
+            減少重複工作，節省時間。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 尋找和整理資料</h3>
+          <p>
+            使用搜尋、篩選、排序、資料列分組和分類加總，
+            找出重要內容，讓資料井然有序。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 可調整的顯示設定</h3>
+          <p>
+            自訂欄寬、列高和字體大小，
+            在手機上舒適地查看和編輯資料。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 檔案匯出與匯入</h3>
+          <p>
+            支援匯出 Excel、PDF 和 CSV 檔案，
+            輕鬆分享、列印和整理資料。
+            Excel 和 PDF 匯出檔案可包含表格中儲存的多個圖表，
+            不受目前查看表格或圖表的模式影響。
+            CSV 匯入功能也方便您與其他工具交換資料。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 密碼保護和加密</h3>
+          <p>
+            使用密碼和加密功能保護重要表格，
+            守護您的隱私和記錄。
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>✅ 加密備份與還原</h3>
+          <p>
+            備份至本機或 Google 雲端硬碟，
+            並支援每日自動備份，讓您更安心。
+            更換裝置或重新安裝應用程式時，可還原您的資料。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="download" aria-labelledby="download-title">
+      <h2 id="download-title">輕鬆追蹤，自信管理</h2>
+      <p>
+        從日常追蹤到工作管理，從整理表格到理解圖表，
+        QSheet 將這些功能整合在一起。
+      </p>
+
+      <a class="button"
+         href="https://play.google.com/store/apps/details?id=com.qsheet.app">
+        前往 Google Play 下載
+      </a>
+    </section>
+
+    <footer>QSheet｜行動電子表格</footer>
+  </main>
+</body>
+</html>
+```
